@@ -17,7 +17,7 @@ bin/
 .vscode/
 .idea/
 EOF
-# Local secrets and transient AI/test files
+# Local environment and test artifacts
 .env
 .env.*
 !.env.example
@@ -25,3 +25,11 @@ EOF
 __pycache__/
 .pytest_cache/
 .ipynb_checkpoints/
+
+# Local working preferences
+/AGENTS.md
+/AGENTS.override.md
+/.codex/
+/.github/copilot-instructions.md
+/.github/instructions/
+/.github/BALANCED_WORKFLOW.md
