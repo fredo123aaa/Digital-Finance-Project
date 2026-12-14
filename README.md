@@ -132,3 +132,13 @@ The results indicate that even traditional markets exhibit stable volatility str
 ## **10. Acknowledgements**
 
 We acknowledge the guidance of our instructors and peers for their feedback and support throughout this academic project.
+
+## Corrected signal experiment
+
+Run the notebook from the repository root with `BN.PA.csv` and `CAP.PA.csv` present. The last two cells use `signal_backtest.py`: a chronological 80/20 split with one boundary observation purged; decisions at close t target close t+1; the final unknown target is excluded. Only held-out predictions appear in the performance curves. Costs are 10 basis points per unit turnover, including entry and liquidation, as a configurable proxy for fees and slippage. Buy-and-hold is shown before costs. Execution at the signal's close is idealized, borrowing/financing costs are absent, and this is not a production execution simulator.
+
+Previous saved strategy curves used misaligned returns and included training rows. They have been cleared and must be rerun; no corrected return claim is made here. Thresholds and tree settings are fixed for this illustrative holdout, not selected on the test period. A walk-forward evaluation and execution study remain follow-up work.
+
+Install `pandas numpy scikit-learn matplotlib pytest` in a Python environment. Verify the signal logic with `python -m pytest -q`.
+
+The tested Python 3.12 CPU-check package versions are recorded in `requirements-checks.txt`. This is separate from the full notebook/training dependency environment.

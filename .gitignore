@@ -17,3 +17,8 @@ bin/
 .vscode/
 .idea/
 EOF
+
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
